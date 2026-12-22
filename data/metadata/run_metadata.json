@@ -1,0 +1,22 @@
+{
+  "dataset_version": "v1.1",
+  "cleaning_version": "1.1.0",
+  "analysis_period_ist": "2026-08-03 06:00:31 to 2026-11-22 23:59:33 IST (16 weeks)",
+  "night_launch_ist": "2026-09-28 00:00:00 IST (Weeks 9\u201316)",
+  "last_run_utc": "2026-12-22 16:25:58 UTC",
+  "sql_scripts": [
+    "01_data_profiling.sql",
+    "02_data_cleaning.sql",
+    "03_duplicate_detection.sql",
+    "04_timezone_normalization.sql",
+    "05_night_day_analysis.sql",
+    "06_city_profitability.sql",
+    "07_contribution_margin.sql",
+    "08_customer_retention.sql",
+    "09_refund_analysis.sql",
+    "10_experiment_analysis.sql",
+    "11_final_12_questions.sql"
+  ],
+  "validation_passed": true,
+  "validation_checks_count": 9
+}
