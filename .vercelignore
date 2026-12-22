@@ -1,0 +1,24 @@
+# Exclude raw data, local DuckDB, Python source, and tests from Vercel static deploys
+data/raw/
+data/processed/zippto.duckdb
+data/processed/zippto.duckdb.wal
+data/processed/orders_delivered.parquet
+data/processed/experiment_users.parquet
+data/processed/store_nights.parquet
+data/processed/stores.parquet
+data/metadata/
+dashboard/
+src/
+sql/
+tests/
+scripts/
+reports/
+screenshots/
+app.py
+requirements.txt
+.streamlit/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.env
