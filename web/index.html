@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zippto Night Owl | Night Operations Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" defer></script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="loading" class="loading-screen">Loading verified Zippto Night Owl DuckDB analytics cube...</div>
+
+  <div id="app" class="app-shell hidden">
+    <aside id="sidebar" class="sidebar">
+      <div class="brand-card">
+        <div class="brand-title">ZIPPTO NIGHT OWL</div>
+        <div class="brand-sub">Night Operations Intelligence &bull; v1.1</div>
+      </div>
+
+      <div>
+        <div class="side-label">Workspace Views</div>
+        <div id="nav-list" class="nav-list"></div>
+      </div>
+
+      <div>
+        <div class="side-label">Global Filters (Exact Cube)</div>
+        <div class="filter-box">
+          <div>
+            <label>Cities</label>
+            <div id="gf-cities" class="chip-group"></div>
+          </div>
+          <div>
+            <label>Post-Launch Weeks (W9–W16)</label>
+            <div id="gf-weeks" class="chip-group"></div>
+          </div>
+          <div>
+            <label for="gf-hour">Hour Band (IST)</label>
+            <select id="gf-hour">
+              <option value="All">All Hours (00:00–23:59 IST)</option>
+              <option value="Night">Night (00:00–04:00 IST)</option>
+              <option value="Day">Day (06:00–23:59 IST)</option>
+              <option value="Early Night">Early Night (00:00–01:59 IST)</option>
+              <option value="Late Night">Late Night (02:00–03:59 IST)</option>
+            </select>
+          </div>
+          <div>
+            <label for="gf-exp">Experiment Group</label>
+            <select id="gf-exp">
+              <option value="All">All Groups</option>
+              <option value="free_delivery">free_delivery (Treatment)</option>
+              <option value="control">control (₹25 Fee)</option>
+            </select>
+          </div>
+          <button id="gf-reset" class="btn btn-sm" type="button">Reset Global Filters</button>
+        </div>
+      </div>
+
+      <div class="card" style="padding:0.65rem 0.75rem;margin-bottom:0;">
+        <div class="side-label" style="margin-bottom:0.2rem;">Official Baseline (Since Launch)</div>
+        <div class="verdict-row"><span>Night CM / Ord</span><strong id="side-n-cm" class="txt-neg"></strong></div>
+        <div class="verdict-row"><span>Day CM / Ord</span><strong id="side-d-cm" class="txt-pos"></strong></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <button id="mobile-menu-btn" class="btn mobile-toggle" type="button">Menu &amp; Filters</button>
+        <div class="topbar-actions">
+          <button id="theme-toggle" class="btn btn-sm" type="button">Dark Mode</button>
+          <a class="btn btn-sm btn-primary" href="./final_report.pdf" target="_blank" rel="noopener">CFO Report PDF</a>
+          <a class="btn btn-sm" href="https://github.com/johnvictorchavala/ZIPPTO-NIGHT-OWL-NIGHT-OPERATIONS-INTELLIGENCE" target="_blank" rel="noopener">GitHub Repo</a>
+        </div>
+      </div>
+
+      <section id="bento-header" class="bento-header"></section>
+      <div id="filter-strip" class="filter-strip"></div>
+      <div id="view-root"></div>
+    </main>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
