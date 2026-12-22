@@ -2,6 +2,11 @@
 
 > *"Understanding the economics of midnight grocery delivery through data."*
 
+**Live Links (Public — No Login Required):**
+- **Interactive BI Dashboard (Vercel):** https://zippto-night-owl-night-operations-i.vercel.app
+- **CFO Report & One-Page Memo (PDF):** https://zippto-night-owl-night-operations-i.vercel.app/final_report.pdf
+- **Public GitHub Repository:** https://github.com/johnvictorchavala/ZIPPTO-NIGHT-OWL-NIGHT-OPERATIONS-INTELLIGENCE
+
 An enterprise-grade Business Intelligence, SQL Analytics, Dynamic Decision Engine, and Experimentation Platform evaluating whether **Zippto's midnight-to-4:00 AM IST delivery operations** are making or losing money across 16 weeks (`340,249` raw rows / `316,981` cleaned delivered orders) and 4 metro markets.
 
 ---
